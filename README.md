@@ -41,4 +41,6 @@ Right now, I'm learning by building small projects, testing security tools, and 
 
 ## Contact
 
-GitHub: [@titledontcry](https://github.com/titledontcry)
+[![GitHub](https://img.shields.io/badge/GitHub-titledontcry-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/titledontcry)
+[![Facebook](https://img.shields.io/badge/Facebook-Title-1877F2?style=flat-square&logo=facebook&logoColor=white)](https://www.facebook.com/calkestisssss)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Title-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/titledontcry/)
