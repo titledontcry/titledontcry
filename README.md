@@ -1,4 +1,4 @@
-# Hi, I'm Title 👋
+# Hi, I'm Attachat Channakorn (Title) 👋
 
 I'm a Computer Engineering student interested in cybersecurity, especially Blue Team, Red Team, and AI automation.
 
@@ -8,7 +8,7 @@ Right now, I'm learning by building small projects, testing security tools, and 
 
 - Blue Team / SOC analysis
 - AI Security
-- Penetration testing
+- AI research
 - AI automation workflows
 - Full-stack development
 
@@ -33,11 +33,9 @@ Right now, I'm learning by building small projects, testing security tools, and 
 
 ## Currently learning
 
-- Next.js and Supabase
-- SOC and incident response workflow
-- Web application security
+- AWS cloud
+- AI security
 - Automation with n8n
-- Building projects for my portfolio
 
 ## Contact
 
