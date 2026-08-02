@@ -6,11 +6,11 @@ Right now, I'm learning by building small projects, testing security tools, and 
 
 ## What I'm interested in
 
-- Blue Team / SOC analysis
+- Malware Analysis
 - AI Security
-- AI research
 - AI automation workflows
 - Full-stack development
+- Penetration Testing
 
 ## Tools I use / learn
 
